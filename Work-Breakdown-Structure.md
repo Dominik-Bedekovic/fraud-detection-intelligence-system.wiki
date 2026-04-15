@@ -79,4 +79,4 @@
 9.3. Final documentation  
 9.4. Deployment / Docker
 
-→ [[Next Page]]
+→ [[Pert chart]]
