@@ -1,1 +1,10 @@
-_Placeholder_
+| ID   | Category                  | Requirement                                                                                                                                                  |
+| ---- | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| NF1  | Performance               | The backend should return a single prediction request within a reasonable time under normal local development conditions.                                    |
+| NF2  | Reliability               | Critical missing artifacts such as the dataset file or model file shall produce explicit errors.                                                             |
+| NF3  | Reproducibility           | The ML workflow shall use fixed random seeds where implemented to improve repeatability of Alpha checkpoint results.                                         |
+| NF4  | Train-serving consistency | The same serialized sklearn pipeline used during training shall be used during backend inference.                                                            |
+| NF5  | Maintainability           | The project shall separate concerns into `data/`, `ml/`, `backend/`, `frontend/` folders.                                                       |                                                          |
+| NF6  | Extensibility             | The architecture should remain extensible for future frontend, database, authentication, and deployment features.                                            |
+| NF7  | Documentation accuracy    | Any metric values stated in documentation shall only be treated as final reference values if they match a real executed run of the current code and dataset. |
+| NF8  | Input integrity           | The backend shall validate and normalize categorical input before model inference.                                                                           |
