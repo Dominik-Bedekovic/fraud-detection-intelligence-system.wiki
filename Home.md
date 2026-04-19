@@ -18,3 +18,4 @@
 
 ### Project Management
 - [[Work Breakdown Structure]]
+- [[PERT]]
