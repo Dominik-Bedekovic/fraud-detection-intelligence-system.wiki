@@ -1,1 +1,1 @@
-_placeholder_
+![Sequence Diagram](https://raw.githubusercontent.com/wiki/Dominik-Bedekovic/fraud-detection-intelligence-system/diagrams/Sequence_Diagram.png  "Sequence Diagram")
