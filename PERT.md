@@ -9,7 +9,7 @@
 | B  | Dataset & Data Documentation      | 10                     | A             |
 | C  | Machine Learning Baseline         | 24                     | B             |
 | D  | Backend v1                        | 16                     | A, C          |
-| E  | Documentation                     | 12                     | A, B, C, D    |
+| E  | Documentation                     | 12                     | A,            |
 | F  | Frontend                          | 18                     | A, D          |
 | G  | Dashboard & Flagging              | 14                     | F             |
 | H  | Database Design                   | 8                      | A             |
