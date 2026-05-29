@@ -14,6 +14,7 @@
 
 ### Tests
 - [[Backend and ML Unit Tests]]
+- [[GitHub Actions Automated Test Workflow]]
 
 ### Requirements
 - [[Functional Requirements]]
