@@ -1,5 +1,5 @@
 ### PERT Diagram
-![PERT](docs/pert-diagram.drawio.svg)
+![PERT](https://raw.githubusercontent.com/USERNAME/REPO/main/docs/pert-diagram.drawio.svg)
 
 ### PERT Table
 
