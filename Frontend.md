@@ -32,11 +32,20 @@ It provides a user interface that enables interaction between the user and the b
 
 The frontend provides the following functions:
 
-- Manual input of single transaction data  
-- Upload of batch transaction data (.csv)  
-- Sending HTTP/HTTPS requests to the backend API in JSON format  
-- Receiving prediction results from the backend API  
-- Displaying fraud probability to the user  
+- User registration
+- User authentication (login/logout)
+- Role-based access control
+- Manual transaction submission
+- Batch transaction upload (.csv)
+- Fraud prediction requests
+- Displaying prediction results
+- Transaction history viewing
+- Dashboard visualization and analytics
+- Viewing flagged transactions
+- User profile management
+- Administrative user management
+- Viewing individual user transaction histories
+- Navigation between application modules 
 
 ---
 
@@ -76,6 +85,9 @@ This diagram illustrates the flow of a prediction request from the user through 
 - Must be compatible with modern web browsers  
 - Performance is limited by browser capabilities and network latency  
 - Input validation and security must be handled to prevent invalid or malicious data  
+- Protected routes require authentication
+- Administrative functionality requires administrator privileges
+- User data must only be accessible to authorized users
 
 ---
 
@@ -87,6 +99,9 @@ The system assumes the following:
 - API endpoint `/predict` is available and functioning correctly  
 - Input data follows the required backend format  
 - Users have access to a local or remote network  
+- Authentication services are operational
+- Database services are available
+- User roles are correctly configured
 
 ---
 
@@ -95,8 +110,11 @@ The system assumes the following:
 The following features may be added in future versions:
 
 - Improved UI/UX design  
-- User authentication system  
-- Transaction history tracking  
-- Dashboard visualization (charts and analytics)  
 - Improved error handling and validation  
 - Enhanced security mechanisms  
+- Real-time fraud monitoring
+- Email notifications
+- Advanced analytics
+- Multi-factor authentication
+- Audit logging
+- Exporting reports
