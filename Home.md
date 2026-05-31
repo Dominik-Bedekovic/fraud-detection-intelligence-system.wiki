@@ -12,16 +12,19 @@
 ### Database & Backend integration
 - [[Database and Backend Integration]]
 
+### Frontend
+- [[Frontend]]
+
 ### Tests
 - [[Backend and ML Unit Tests]]
 - [[GitHub Actions Automated Test Workflow]]
 
+### OO Metrics
+- [[OO Metrics]]
+
 ### Requirements
 - [[Functional Requirements]]
 - [[Non‐Functional Requirements]]
-
-### Diagrams
-- [[Diagrams]]
 
 ### Project Management
 - [[Work Breakdown Structure]]
