@@ -65,7 +65,7 @@ This diagram shows the main functionalities available to the user in the fronten
 
 <br><br>
 
-<img width="361" height="261" alt="frontend-use-case drawio" src="https://github.com/user-attachments/assets/da9d50cd-3502-470b-a3ba-055134e54930" />
+![Use Case Diagram](diagrams/use-case-diagram.png)
 
 ---
 
