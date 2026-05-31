@@ -8,7 +8,7 @@
 
 The Work Breakdown Structure (WBS) defines the scope of the Fraud Detection Intelligence System project by decomposing it into smaller, manageable deliverables and tasks. The project is divided into two major development phases: the Alpha checkpoint and the Beta checkpoint.
 
-The Alpha checkpoint focuses on establishing the project's foundation, including machine learning model development, backend and frontend implementation, as well as supporting documentation. The Beta checkpoint expands the system with advanced functionality such as transaction monitoring, user authentication, database integration, deployment, and final system integration.
+The Alpha checkpoint focuses on establishing the project's foundation, including dataset preparation, machine learning model development, backend and frontend implementation, as well as supporting documentation.. The Beta checkpoint expands the system with advanced functionality such as transaction monitoring, user authentication, database integration, deployment, and final system integration.
 
 
 ## Alpha Checkpoint
