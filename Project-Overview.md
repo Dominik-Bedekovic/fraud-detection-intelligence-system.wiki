@@ -2,7 +2,9 @@
 ## Fraud Detection System
 
 **Version:** 0.9.0
+
 **Status:** Alpha and Beta Scope Definition
+
 **Prepared for:** Project Documentation and Review  
 
 ---
