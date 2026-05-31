@@ -1,7 +1,9 @@
-← [[Home]]
+### PERT Diagram
+![PERT](docs/pert-diagram.drawio.svg)
 
+### PERT Table
 
-# PERT Table
+<details>
 
 | ID | Task                              | Effort (person-hours) | Preconditions |
 |----|-----------------------------------|------------------------|---------------|
@@ -18,4 +20,6 @@
 | K  | User Registration and Login       | 10                     | I, F          |
 | L  | Integration and Finalization      | 15                     | D, F, G, J, K |
 | M  | Deployment / Docker               | 8                      | L             |
+</details>
 
+---
