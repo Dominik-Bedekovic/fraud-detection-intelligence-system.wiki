@@ -22,8 +22,8 @@
 ### OO Metrics
 - [[OO Metrics]]
 
-### Profilling
-- [[Profilling]]
+### Profiling
+- [[Profiling]]
 
 ### Requirements
 - [[Functional Requirements]]
