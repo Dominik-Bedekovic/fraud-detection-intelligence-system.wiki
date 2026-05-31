@@ -1,8 +1,8 @@
 # Project Overview
 ## Fraud Detection System
 
-**Version:** 1.0  
-**Status:** Draft for Alpha Checkpoint / Foundation Version  
+**Version:** 0.9.0
+**Status:** Alpha and Beta Scope Definition
 **Prepared for:** Project Documentation and Review  
 
 ---
