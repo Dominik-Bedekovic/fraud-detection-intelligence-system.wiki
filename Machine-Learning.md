@@ -93,6 +93,12 @@ python -m ml.train
 
 ---
 
+## Sequence Diagram
+
+![Sequence Diagram](https://raw.githubusercontent.com/wiki/Dominik-Bedekovic/fraud-detection-intelligence-system/diagrams/Sequence_Diagram.png  "Sequence Diagram")
+
+---
+
 ## Model Evaluation
 
 Each candidate model is evaluated using:
