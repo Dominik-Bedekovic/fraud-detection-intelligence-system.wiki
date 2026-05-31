@@ -26,27 +26,34 @@ It serves as a formal reference for the **Alpha checkpoint scope**, while also r
 
 ### 1.2 Scope
 
-The current project scope includes:
+The project scope includes:
 
-- Local dataset-based training  
-- Feature engineering and preprocessing  
-- Candidate model training and comparison  
-- Threshold-based classification  
-- Export of a reusable model bundle  
-- FastAPI backend endpoints for status and prediction  
-- Swagger UI-based testing  
-- Project documentation and team workflow tracking  
+###Alpha Checkpoint
 
-#### Out of Scope (Alpha Checkpoint)
+- Local dataset-based training
+- Data preprocessing and feature engineering
+- Candidate model training and comparison
+- FastAPI backend implementation
+- Prediction API endpoints
+- Basic frontend application
+- Transaction input form
+- Backend/frontend integration
+- Project documentation and team workflow tracking
 
-The following are **not included** in the current implementation:
+###Beta Checkpoint
 
-- Production frontend  
-- Database persistence  
-- Authentication and authorization  
-- Dashboard analytics  
-- Deployment automation  
-- Case review workflow  
+- Dashboard implementation
+- Transaction history management
+- Flagged transaction monitoring
+- Analytics and reporting views
+- Database integration
+- User management
+- User registration and authentication
+- Persistent storage of transactions and predictions
+- End-to-end system integration
+- Deployment preparation
+- Docker containerization
+- Testing and documentation
 
 ---
 
