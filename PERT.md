@@ -1,5 +1,6 @@
 ### PERT Diagram
-![PERT](images/pert-diagram.drawio.svg)
+![PERT dijagram](https://raw.githubusercontent.com/Dominik-Bedekovic/fraud-detection-intelligence-system/main/docs/pert-diagram.drawio.svg)
+# PERT dijagram
 
 ### PERT Table
 
